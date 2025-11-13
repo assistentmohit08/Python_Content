@@ -1,0 +1,49 @@
+
+🧩 Module 2: Intermediate Python (Weeks 3–4)
+🎯 Goal: Learn OOP, modules, and handle real-world data
+हिन्दी: Object-Oriented Programming और असली data को संभालना सीखना।
+
+
+🔹 Topics Covered
+
+Object-Oriented Programming
+Classes, Objects, Methods, Constructors
+Instance vs Class variables
+Inheritance, Polymorphism, Encapsulation, Abstraction
+
+
+File I/O with Formats
+.csv, .json (read/write with csv and json modules)
+
+
+Working with Libraries
+Intro to NumPy and Pandas
+Reading, manipulating data
+
+Advanced Exception Handling
+Multiple exceptions, custom exceptions
+try-except-else-finally structure
+
+
+Functional Programming Tools
+Lambda, Map, Filter, Reduce
+Decorators, Iterators, Generators
+Creating your own iterator
+Using yield for generators
+Function decorators
+
+
+🧠 Logic Drills
+Debug OOP-based code
+Write short lambda expressions
+
+
+🧰 Mini Projects
+File Analyzer (read CSV and summarize)
+Banking System (OOP concepts)
+
+
+🧩 Weekly Challenge
+➡️ Build a “Contact Manager App” (CRUD operations)
+
+

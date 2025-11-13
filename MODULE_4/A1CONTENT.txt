@@ -1,0 +1,120 @@
+🎯 Goal: Master Data Structures + Algorithms for coding interviews
+हिन्दी: DSA में महारत हासिल करना ताकि coding interview clear हो सके।
+
+📚 Week 7 — Arrays & Strings (Foundation of Logic)
+
+Topics:
+
+Arrays: Traversal, insertion, deletion
+Prefix Sum, Kadane’s Algorithm
+Sliding Window problems
+Searching & Sorting basics
+Strings: Reversal, rotation, palindrome check
+Pattern matching (Naive, KMP overview)
+
+🧠 Logic Drills:
+Rotate array (left/right)
+Reverse words in a sentence
+Find subarray with maximum sum
+Check if two strings are anagrams
+
+🧰 Mini Project: Word Auto-Corrector
+➡ Build a system that suggests corrections for misspelled words using edit distance.
+
+📚 Week 8 — Linked Lists
+
+Topics:
+Singly, Doubly, Circular Linked List
+Fast & Slow pointer techniques (Floyd cycle, mid element)
+Insertion, deletion, reversal
+Merge two sorted lists
+
+🧠 Logic Drills:
+Reverse a linked list (iterative + recursive)
+Detect and remove loop
+Find nth node from end
+
+🧰 Mini Project: Music Playlist using Linked List
+➡ Create a playlist app where each song node links to the next/previous one.
+
+📚 Week 9 — Stacks & Queues
+
+Topics:
+Stack (list, deque), Queue, Circular Queue
+Priority Queue / Heap Intro
+Applications: Balanced Parentheses, Undo/Redo, Next Greater Element
+
+🧠 Logic Drills:
+Evaluate postfix expression
+Implement two stacks in one array
+Generate binary numbers using queue
+
+🧰 Mini Project: Expression Evaluator
+➡ Build a calculator to evaluate infix/postfix expressions.
+
+📚 Week 10 — Trees & Graphs
+
+Topics:
+Binary Tree, BST, Traversals (Inorder, Preorder, Postorder)
+BFS, DFS
+Graph representation (Adjacency List/Matrix)
+Detect cycles, find shortest path (BFS/Dijkstra)
+
+🧠 Logic Drills:
+Find tree depth
+Mirror a binary tree
+Detect cycle in graph
+
+🧰 Mini Project: Family Tree Visualizer
+➡ Represent and visualize relationships like parent, child, sibling connections.
+
+📚 Week 11 — Recursion & Backtracking
+
+Topics:
+Recursion fundamentals (base + recursive case)
+Backtracking: Maze Path, N-Queens, Subset Sum, Permutations
+Divide and Conquer
+
+🧠 Logic Drills:
+Tower of Hanoi
+Generate all subsets of a set
+Word search in a grid
+
+🧰 Mini Project: Sudoku Solver
+➡ Solve Sudoku using backtracking algorithm.
+
+📚 Week 12 — Sorting, Searching & Dynamic Programming
+
+Topics:
+Sorting: Bubble, Merge, Quick, Counting
+Searching: Binary Search variants (first/last occurrence, rotation)
+DP Basics: Memoization & Tabulation
+Classic Problems: Fibonacci, Knapsack, LIS, Coin Change
+
+🧠 Logic Drills:
+Convert iterative → recursive
+Count unique paths in grid
+Minimum coin change
+
+🧰 Mini Project: Stock Profit Maximizer
+➡ Find maximum profit from stock prices using DP.
+
+🧩 Extra Topics for MNC Readiness
+
+1️⃣ Time & Space Complexity
+Big-O, Big-Theta, Big-Omega
+Analyzing loops, recursion
+Optimize code to reduce complexity
+
+2️⃣ Problem Patterns (Very Important)
+Two Pointer
+Sliding Window
+Fast & Slow Pointer
+Binary Search on Answer
+Recursion to Iteration
+
+3️⃣ Mock Interview Rounds
+Round 1: Easy–Medium problems (arrays, strings)
+Round 2: Medium–Hard (linked list, tree, recursion)
+Round 3: Optimization, complexity explanation
+Round 4: HR + Project explanation

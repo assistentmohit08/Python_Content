@@ -1,0 +1,220 @@
+🧩 Module 1: Beginner Python (Weeks 1–2)
+🎯 Goal: Build strong Python fundamentals + logical thinking
+हिन्दी: Python की मजबूत नींव बनाना और सोचने की तार्किक क्षमता बढ़ाना।
+
+
+🔹 Topics Covered
+
+Python Setup & Environment
+Installation, Jupyter/VSCode, virtualenv
+Writing and running first program
+Understanding indentation and syntax
+Variables, Data Types, and Input/Output
+int, float, str, bool, complex
+Input using input(), Output using print()
+Type casting (int(), float(), str())
+Operators & Expressions
+Arithmetic, Relational, Logical, Assignment, Bitwise, Membership
+Operator precedence
+Conditional Statements
+if, elif, else, nested conditions, ternary operators
+Loops & Control Flow
+for, while, break, continue, pass
+Loop-else concept
+Functions
+Definition, Parameters, Return values
+Default, Keyword, *args, **kwargs
+Lambda functions
+Strings & String Manipulation
+Indexing, slicing, string methods
+f-strings, formatting
+Regular Expressions (Intro to re module)
+
+
+Core Data Structures
+List: creation, slicing, methods, comprehension
+Tuple: immutability, packing/unpacking
+Set: uniqueness, operations
+Dictionary: key-value, nested dicts
+
+
+File Handling
+Open, Read, Write, Append
+Read/write .txt, .csv, .json
+
+
+Basic Exception Handling
+try, except, finally, raise
+
+
+🧠 Logic Drills
+Predict output
+Debug small code snippets
+Trace variable states
+
+
+🧰 Mini Projects
+Simple Calculator
+Word Counter
+To-Do List CLI App
+
+
+🧩 Weekly Challenge
+➡️ Build a “Student Grade Tracker”
+
+
+
+🧩 Module 2: Intermediate Python (Weeks 3–4)
+🎯 Goal: Learn OOP, modules, and handle real-world data
+हिन्दी: Object-Oriented Programming और असली data को संभालना सीखना।
+
+
+🔹 Topics Covered
+
+Object-Oriented Programming
+Classes, Objects, Methods, Constructors
+Instance vs Class variables
+Inheritance, Polymorphism, Encapsulation, Abstraction
+
+
+File I/O with Formats
+.csv, .json (read/write with csv and json modules)
+
+
+Working with Libraries
+Intro to NumPy and Pandas
+Reading, manipulating data
+
+Advanced Exception Handling
+Multiple exceptions, custom exceptions
+try-except-else-finally structure
+
+
+Functional Programming Tools
+Lambda, Map, Filter, Reduce
+Decorators, Iterators, Generators
+Creating your own iterator
+Using yield for generators
+Function decorators
+
+
+🧠 Logic Drills
+Debug OOP-based code
+Write short lambda expressions
+
+
+🧰 Mini Projects
+File Analyzer (read CSV and summarize)
+Banking System (OOP concepts)
+
+
+🧩 Weekly Challenge
+➡️ Build a “Contact Manager App” (CRUD operations)
+
+
+
+🧩 Module 3: Advanced Python (Weeks 5–6)
+🎯 Goal: Write optimized, efficient & clean Python code
+हिन्दी: साफ-सुथरा और तेज़ Python कोड लिखना सीखना।
+
+
+🔹 Topics Covered
+List & Dictionary Comprehensions
+Modules & Packages (Import, Create your own)
+Working with APIs (Requests, JSON)
+Virtual Environments & Dependency Management
+Regular Expressions (Advanced)
+Error Handling (In-depth)
+
+Data Visualization
+Basics of matplotlib and seaborn
+
+
+Python Optimization Techniques
+Timeit module
+Memory optimization
+Generator vs List comprehension
+
+
+🧠 Logic Drills
+Predict outputs of advanced list comprehensions
+Optimize given code snippets
+
+
+🧰 Mini Projects
+Weather App (using API)
+Data Visualizer (using CSV + matplotlib)
+
+
+🧩 Weekly Challenge
+➡️ Build a “Data Analysis Dashboard” (Python + Pandas)
+
+
+
+🧩 Module 4: DSA with Python (Weeks 7–12)
+🎯 Goal: Master Data Structures + Algorithms for coding interviews
+हिन्दी: DSA में महारत हासिल करना ताकि coding interview clear हो सके।
+
+
+📚 Week 7 — Arrays & Strings
+Searching, Sorting, Prefix Sum, Sliding Window
+String pattern matching, Palindromes
+
+
+🧠 Logic Drill → Rotate array, reverse words
+🧰 Mini Project → Word Auto-Corrector
+
+
+📚 Week 8 — Linked Lists
+Singly, Doubly, Circular Lists
+Fast & Slow Pointer techniques
+
+🧠 Visual Trace → Add/Delete/Reverse operations
+🧰 Mini Project → Music Playlist using Linked List
+
+
+📚 Week 9 — Stacks & Queues
+Stack (list/deque), Queue, Circular Queue, Priority Queue
+Applications: Balanced Parentheses, Undo/Redo
+
+
+🧰 Mini Project → Expression Evaluator
+
+
+📚 Week 10 — Trees & Graphs
+Binary Tree, BST, Traversals (BFS, DFS)
+Graph representation (Adjacency list/matrix), Shortest Path
+
+
+🧰 Mini Project → Family Tree Visualizer
+🧠 Logic Drill → Find depth, detect cycles
+
+
+📚 Week 11 — Recursion & Backtracking
+Tower of Hanoi, N-Queens, Subset Sum, Maze paths
+
+
+🧰 Mini Project → Sudoku Solver
+
+
+📚 Week 12 — Sorting, Searching & Dynamic Programming
+Bubble, Merge, Quick Sort
+Binary Search variants
+DP Problems: Fibonacci, Knapsack, LIS
+
+
+🧰 Mini Project → Stock Profit Maximizer
+🧠 Logic Drill → Write iterative → recursive versions
+
+
+🧩 Module 5: Interview Prep Mode (Weeks 13–15)
+🎯 Goal: Crack coding interviews with confidence
+हिन्दी: आत्मविश्वास के साथ इंटरव्यू clear करना।
+
+
+🔹 Content Overview
+LeetCode-style Problems (Easy → Hard)
+Time & Space Complexity Analysis
+Common Interview Questions (FAANG-style)
+Problem Solving Framework (Brute Force → Optimal)
+Mock Coding Tests + Feedback

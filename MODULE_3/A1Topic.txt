@@ -1,0 +1,37 @@
+
+🧩 Module 3: Advanced Python (Weeks 5–6)
+🎯 Goal: Write optimized, efficient & clean Python code
+हिन्दी: साफ-सुथरा और तेज़ Python कोड लिखना सीखना।
+
+
+🔹 Topics Covered
+List & Dictionary Comprehensions
+Modules & Packages (Import, Create your own)
+Working with APIs (Requests, JSON)
+Virtual Environments & Dependency Management
+Regular Expressions (Advanced)
+Error Handling (In-depth)
+
+Data Visualization
+Basics of matplotlib and seaborn
+
+
+Python Optimization Techniques
+Timeit module
+Memory optimization
+Generator vs List comprehension
+
+
+🧠 Logic Drills
+Predict outputs of advanced list comprehensions
+Optimize given code snippets
+
+
+🧰 Mini Projects
+Weather App (using API)
+Data Visualizer (using CSV + matplotlib)
+
+
+🧩 Weekly Challenge
+➡️ Build a “Data Analysis Dashboard” (Python + Pandas)
+

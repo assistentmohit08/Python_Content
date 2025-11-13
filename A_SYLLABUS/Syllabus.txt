@@ -1,0 +1,173 @@
+Module 1: Beginner Python (Weeks 1–2)
+
+🎯 Goal: Build strong Python fundamentals + logic thinking
+
+Topics Covered:
+
+Python setup & basics (variables, data types, I/O)
+Operators and expressions
+Conditional statements (if-else)
+Loops (for, while)
+Functions and return values
+Strings and string manipulation
+Lists, Tuples, Dictionaries, Sets
+File handling
+Basic Exception handling
+
+
+
+Practice: Mini projects
+
+🧠 Logic Drills:
+Predict outputs, debug small snippets, find errors.
+
+
+🧰 Mini Projects:
+Simple Calculator
+Word Counter
+To-Do List CLI App
+
+
+🧩 Weekly Challenge:
+Build a “Student Grade Tracker” program.
+
+
+
+Module 2: Intermediate Python (Weeks 3–4)
+
+🎯 Goal: Learn OOP, modules, and handle real-world data
+
+Topics Covered:
+
+Object-Oriented Programming (Classes, Objects)
+Inheritance, Polymorphism, Encapsulation
+File I/O (CSV, JSON)
+Working with Libraries (NumPy, Pandas intro)
+Exception handling (try-except-else-finally)
+Lambda, Map, Filter, Reduce
+Decorators, Iterators, and Generators
+
+
+🧠 Logic Drills:
+
+Debug class-based code
+Write short functions using lambda, map, etc.
+
+
+🧰 Mini Projects:
+File Analyzer (read CSV and summarize data)
+Banking System using OOP
+
+
+🧩 Weekly Challenge:
+Build a “Contact Manager App” with CRUD operations.
+
+
+
+Module 3: Advanced Python (Weeks 5–6)
+🎯 Goal: Write efficient, optimized, and clean Python code
+
+Topics Covered:
+List Comprehensions & Advanced Data Structures
+Modules & Packages
+Working with APIs
+Virtual Environments & PIP
+Regular Expressions
+Error handling in depth
+Data Visualization (Matplotlib/Seaborn basics)
+Python Optimization Techniques
+
+
+🧠 Logic Drills:
+
+Predict output of list comprehension
+Optimize code snippets
+
+
+🧰 Mini Projects:
+Weather App using API
+Data Visualizer
+
+
+🧩 Weekly Challenge:
+Create a “Data Analysis Dashboard” (Python + Pandas).
+
+
+
+Module 4: DSA with Python (Weeks 7–12)
+🎯 Goal: Master Data Structures + Algorithms for interviews
+
+📚 Core Topics:
+Week 7: Arrays & Strings
+Searching, Sorting, Prefix Sum, Sliding Window
+String pattern matching, Palindromes
+
+
+Mini Project: Word Auto-Corrector
+Logic Drill: Rotate array, reverse words
+
+
+Week 8: Linked Lists
+Singly, Doubly, Circular Linked List
+Fast & Slow pointer techniques
+
+
+Mini Project: Music Playlist using Linked List
+Visual Dry Run: Add/Delete/Reverse operations
+
+
+Week 9: Stacks & Queues
+Stack using list/deque
+Queue, Circular Queue, Priority Queue
+Applications: Balanced Parentheses, Undo-Redo, Browser History
+
+
+Mini Project: Expression Evaluator
+
+Week 10: Trees & Graphs
+Binary Tree, BST, Traversals
+Graph Representation (Adjacency List/Matrix)
+BFS, DFS, Shortest Path
+
+
+Mini Project: Family Tree Visualizer
+Logic Drill: Find depth, detect cycles
+
+
+Week 11: Recursion & Backtracking
+Tower of Hanoi, N-Queens, Subset Sum
+Recursion tree diagrams
+
+
+Mini Project: Sudoku Solver
+
+
+Week 12: Sorting, Searching & Dynamic Programming
+Bubble, Merge, Quick Sort
+Binary Search variations
+DP problems (Fibonacci, Knapsack, etc.)
+
+
+Mini Project: Stock Profit Maximizer
+Logic Drill: Write iterative → recursive versions
+
+
+Module 5: Interview Prep Mode (Weeks 13–15)
+🎯 Goal: Crack coding interviews with confidence
+
+Content:
+LeetCode-style problems (Easy → Hard)
+Time & Space complexity analysis
+Common interview questions (FAANG-style)
+Problem-solving strategies (brute force → optimal)
+Mock coding tests
+
+Topics:
+Arrays & Strings (5 problems)
+Linked Lists (3 problems)
+Trees (3 problems)
+Graphs (2 problems)
+DP (4 problems)
+
+
+Bonus: Behavioral interview tips + resume project section

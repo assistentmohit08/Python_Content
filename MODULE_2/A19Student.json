@@ -1,0 +1,10 @@
+{
+    "name": "Mohit",
+    "age": 21,
+    "course": "AI and ML",
+    "skills": [
+        "tensorflow",
+        "python",
+        "DV"
+    ]
+}

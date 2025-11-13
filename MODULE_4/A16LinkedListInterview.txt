@@ -1,0 +1,227 @@
+🧠 1️⃣ INTRODUCTION TO LINKED LIST
+
+A Linked List is a linear data structure where elements (called nodes) are connected using pointers (references) instead of being stored in contiguous memory like arrays.
+
+Each node contains:
+
+data — stores value
+
+next — pointer to next node
+
+👉 Think of it as a chain: each node holds data + address of the next node.
+
+
+
+
+⚙️ Advantages over Array:
+| Feature            | Array   | Linked List           |
+| ------------------ | ------- | --------------------- |
+| Memory Allocation  | Fixed   | Dynamic               |
+| Insertion/Deletion | O(n)    | O(1) if pointer known |
+| Random Access      | O(1)    | O(n)                  |
+| Memory Usage       | Compact | Extra pointer memory  |
+
+
+
+
+
+
+🧩 2️⃣ TYPES OF LINKED LIST
+1. Singly Linked List
+Each node points to next node only.
+
+A -> B -> C -> None
+
+
+
+2. Doubly Linked List
+Each node has pointers to both next and prev.
+
+None <- A <-> B <-> C -> None
+
+
+
+
+3. Circular Linked List
+Last node points back to head, forming a circle.
+
+A -> B -> C -> (back to A)
+
+
+
+⚙️ 3️⃣ DETAILED IMPLEMENTATION
+class Node:
+    def __init__(self, data):
+        self.data = data
+        self.next = None
+
+class SinglyLinkedList:
+    def __init__(self):
+        self.head = None
+
+    # Insert at beginning
+    def insert_at_beginning(self, data):
+        new_node = Node(data)
+        new_node.next = self.head
+        self.head = new_node
+
+    # Insert at end
+    def insert_at_end(self, data):
+        new_node = Node(data)
+        if not self.head:
+            self.head = new_node
+            return
+        temp = self.head
+        while temp.next:
+            temp = temp.next
+        temp.next = new_node
+
+    # Insert at position
+    def insert_at_position(self, pos, data):
+        new_node = Node(data)
+        if pos == 0:
+            self.insert_at_beginning(data)
+            return
+        temp = self.head
+        for _ in range(pos - 1):
+            if not temp:
+                print("Position out of range")
+                return
+            temp = temp.next
+        new_node.next = temp.next
+        temp.next = new_node
+
+    # Delete node by value
+    def delete_node(self, key):
+        temp = self.head
+        if temp and temp.data == key:
+            self.head = temp.next
+            temp = None
+            return
+        prev = None
+        while temp and temp.data != key:
+            prev = temp
+            temp = temp.next
+        if not temp:
+            print("Node not found")
+            return
+        prev.next = temp.next
+        temp = None
+
+    # Print all nodes
+    def display(self):
+        temp = self.head
+        while temp:
+            print(temp.data, end=" -> ")
+            temp = temp.next
+        print("None")
+
+
+
+
+
+
+
+
+
+
+✅ DOUBLY LINKED LIST — Implementation
+class Node:
+    def __init__(self, data):
+        self.data = data
+        self.next = None
+        self.prev = None
+
+class DoublyLinkedList:
+    def __init__(self):
+        self.head = None
+
+    def insert_end(self, data):
+        new_node = Node(data)
+        if not self.head:
+            self.head = new_node
+            return
+        temp = self.head
+        while temp.next:
+            temp = temp.next
+        temp.next = new_node
+        new_node.prev = temp
+
+    def display_forward(self):
+        temp = self.head
+        while temp:
+            print(temp.data, end=" <-> ")
+            temp = temp.next
+        print("None")
+
+    def display_backward(self):
+        temp = self.head
+        while temp.next:
+            temp = temp.next
+        while temp:
+            print(temp.data, end=" <-> ")
+            temp = temp.prev
+        print("None")
+
+
+
+
+
+
+
+
+
+
+✅ CIRCULAR LINKED LIST — Implementation
+class Node:
+    def __init__(self, data):
+        self.data = data
+        self.next = None
+
+class CircularLinkedList:
+    def __init__(self):
+        self.head = None
+
+    def insert(self, data):
+        new_node = Node(data)
+        if not self.head:
+            self.head = new_node
+            new_node.next = self.head
+        else:
+            temp = self.head
+            while temp.next != self.head:
+                temp = temp.next
+            temp.next = new_node
+            new_node.next = self.head
+
+    def display(self):
+        if not self.head:
+            print("List is empty")
+            return
+        temp = self.head
+        while True:
+            print(temp.data, end=" -> ")
+            temp = temp.next
+            if temp == self.head:
+                break
+        print("(back to head)")
+
+
+
+
+
+
+
+
+💻 4️⃣ CODING ROUND PROBLEMS (Complete List)
+| Difficulty | Problem                                       | Concept             |
+| ---------- | --------------------------------------------- | ------------------- |
+| 🟢 Easy    | Create a linked list & print elements         | Basics              |
+| 🟢 Easy    | Insert node at beginning/end/position         | Pointers            |
+| 🟡 Medium  | Reverse a linked list (iterative + recursive) | Two-pointer         |
+| 🟡 Medium  | Detect loop using Floyd’s algorithm           | Fast-Slow pointer   |
+| 🟡 Medium  | Find middle of linked list                    | Fast-Slow pointer   |
+| 🔵 Hard    | Merge two sorted lists                        | Merge technique     |
+| 🔵 Hard    | Add two numbers represented by linked lists   | Carry logic         |
+| 🔵 Hard    | Remove nth node from end                      | Two-pointer         |
+| 🔵 Hard    | Flatten a linked list                         | Recursion + merging |
